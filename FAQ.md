@@ -18,4 +18,7 @@ Please make sure that you are using your local geography projection for PALM, no
 
 If your routine crashed at `Resolving surface NaNs...`, it is likely that your PALM domain is too shallow at its lateral boundaries, such that the PALM domain is under WRF's topography. WRF is terrain-following, while PALM is not. This means if in WRF the terrain height is, for example, 1000 m, PALM must have a domain height more than this such that [the surface NaN solver](https://github.com/dongqi-DQ/WRF4PALM/blob/v1.1.2/Surface_NaN_Solver.pdf) can find a value to fill the "underground" NaNs. If most parts of your PALM domain have high topography, use `z_origin` to lift the PALM domain and avoid artificial filling. For example, `z_origin = 250.0` will lift the PALM domain to 250.0 m level. 
 
+## 5. How to open an issue?
+
+Please provide your WRF4PALM namelist and a small portion of WRF files (3 timestamps of WRF) so we can do testing and make the diagnosis. If no input files are provided, the issue will be closed and not answered.
 
