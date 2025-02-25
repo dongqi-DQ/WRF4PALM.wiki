@@ -1,6 +1,6 @@
 To reduce repetitive inquiries, thereby decreasing the time burden on the developers, I put this FAQ page here. I will slowly add all the common issues on this page. 
 
-To all users, please check the FAQ before opening an issue/discussion. If a question/issue is answered here, I will close your inquiries and will not answer them. If you go through the FAQ and still cannot find an answer, feel free to open an issue/discussion on GitHub. Note that I'll not reply to any email enquiries starting 1st March 2025. 
+To all users, please check the FAQ before opening an issue/discussion. If a question/issue is answered here, I will close your inquiries and will not answer them. If you go through the FAQ, the closed issues, and discussions, but still cannot find an answer, feel free to open an issue/discussion on GitHub. Note that I'll not reply to any email enquiries starting 1st March 2025. 
 
 ## 1. Python environment
 
